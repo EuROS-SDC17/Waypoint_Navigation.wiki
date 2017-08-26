@@ -14,7 +14,7 @@ Team members (in alphabetic order):
 
 *Luca Massaron (ITA)*
 
-*Peter Skvarenina (GER)*
+*Peter Skvarenina (GER)* [lead]
 
 # Administration
 Issue tracker can be found here:
@@ -32,12 +32,12 @@ Slack channel:
 * document one or more source files in detail
 
 Source code documentation assignment:
-* Styx - Luca
-* Traffic lane detector - Nikolay
-* Twist controller - Peter
-* Waypoint follower - Brian
-* Waypoint loader - Sangxia
-* Waypoint updater - Nikolay
+* *Styx - Luca*
+* *Traffic lane detector - Nikolay*
+* *Twist controller - Peter*
+* *Waypoint follower - Brian*
+* *Waypoint loader - Sangxia*
+* *Waypoint updater - Nikolay*
 
 ## Phase 2 (August 29 - September 17)
 * assign a developer to each module
