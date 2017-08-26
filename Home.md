@@ -5,11 +5,16 @@
 ***
 
 Team members (in alphabetic order):
-Nikolay Dimitrov (BGR)
-Brian Holt (GBR)
-Sangxia Huang (SWE)
-Luca Massaron (ITA)
-Peter Skvarenina (GER)
+
+*Nikolay Dimitrov (BGR)*
+
+*Brian Holt (GBR)*
+
+*Sangxia Huang (SWE)*
+
+*Luca Massaron (ITA)*
+
+*Peter Skvarenina (GER)*
 
 # Administration
 Issue tracker can be found here:
