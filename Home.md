@@ -26,8 +26,12 @@ Storyboard can be found here:
 Slack channel:
 [EuROS Slack channel](https://carnd.slack.com/messages/euros_team/)
 
+[Default ROS VM](https://classroom.udacity.com/nanodegrees/nd013/parts/6047fe34-d93c-4f50-8336-b70ef10cb4b2/modules/e1a23b06-329a-4684-a717-ad476f0d8dff/lessons/7e3627d7-14f7-4a33-9dbf-75c98a6e411b/concepts/8c742938-8436-4d3d-9939-31e40284e7a6?contentVersion=1.0.0&contentLocale=en-us)
+
+[Self-driving car simulator](https://github.com/udacity/self-driving-car-sim/releases/tag/v0.1)
+
 ## Phase 1 (until August 28)
-* Set-up ROS
+* Set-up ROS (preferably [VM](https://classroom.udacity.com/nanodegrees/nd013/parts/6047fe34-d93c-4f50-8336-b70ef10cb4b2/modules/e1a23b06-329a-4684-a717-ad476f0d8dff/lessons/7e3627d7-14f7-4a33-9dbf-75c98a6e411b/concepts/8c742938-8436-4d3d-9939-31e40284e7a6?contentVersion=1.0.0&contentLocale=en-us))
 * familiarize yourself with the project's skeleton code
 * document one or more source files in detail
 
@@ -45,7 +49,7 @@ Source code documentation assignment:
 
 ## Phase 3 (September 18 - September 24)
 * test module functionality
-* full integration with simulator
+* full integration with [simulator](https://github.com/udacity/self-driving-car-sim/releases/tag/v0.1)
 
 ## Phase 4 (September 25 - October 2)
 * integration with Udacity Carla self-driving car platform (Lincoln MKZ)
