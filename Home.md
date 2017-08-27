@@ -37,7 +37,7 @@ Slack channel:
 
 Source code documentation assignment:
 * *Styx - Luca*
-* *Traffic lane detector - Nikolay*
+* *Traffic light detector - Nikolay*
 * *Twist controller - Peter*
 * *Waypoint follower - Brian*
 * *Waypoint loader - Sangxia*
