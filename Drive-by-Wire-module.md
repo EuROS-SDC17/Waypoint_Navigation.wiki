@@ -15,14 +15,14 @@ Subscribed topics:
 
 Files:
 
-dbw_node.py - Drive-by-Wire ROS node, responsible for publishing control commands to topics
+* dbw_node.py - Drive-by-Wire ROS node, responsible for publishing control commands to topics
 
-dbw_test.py - test for Drive-by-Wire based off reference data
+* dbw_test.py - test for Drive-by-Wire based off reference data
 
-lowpass.py - simple low-pass filter
+* lowpass.py - simple low-pass filter
 
-pid.py - PID controller
+* pid.py - PID controller
 
-twist_controller.py - Drive-by-Wire twist controller responsible for computing control commands
+* twist_controller.py - Drive-by-Wire twist controller responsible for computing control commands
 
-yaw_controller.py - simple yaw angle vehicle controller
+* yaw_controller.py - simple yaw angle vehicle controller
