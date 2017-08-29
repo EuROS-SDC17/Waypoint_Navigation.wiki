@@ -1,6 +1,8 @@
 # Waypoint Updater
 
-This module receives information about the position of the car, the route the car should follow and the various obstacles it detects. The purpose of this module is to publish an altered list to /final_waypoints that avoids hitting an obstacle or running a red light.
+This module receives information about the position of the car, the route the car should follow and the various obstacles it detects. 
+
+The purpose of this module is to publish an altered list to /final_waypoints that avoids hitting an obstacle or running a red light.
 
 ## Subscribes to:
 * /current_pose - Current position of the car
