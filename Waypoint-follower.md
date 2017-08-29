@@ -1,10 +1,10 @@
-The Pure Pursuit code in the waypoint follower is taken directly from Autoware:
+The Pure Pursuit code in the waypoint follower is taken directly from Autoware and is part of the code that we do not need to modify in order to achieve the objectives for the final project.  
 
 https://github.com/CPFL/Autoware/blob/master/ros/src/computing/planning/motion/packages/waypoint_follower/nodes/pure_pursuit
 
+A detailed paper describing the algorithm can be found at http://www.ri.cmu.edu/pub_files/pub3/coulter_r_craig_1992_1/coulter_r_craig_1992_1.pdf
 
-
-There is no expectation that we need to modify this code to achieve the objectives for the final project.  
+> What is pure pursuit? Pure pursuit is a tracking algorithm that works by calculating the curvature that will move a vehicle from its current position to some goal position. The whole point of the algorithm is to choose a goal position that is some distance ahead of the vehicle on the path. The name pure pursuit comes from the analogy that we use to describe the method. We tend to think of the vehicle as chasing a point on the path some distance ahead of it - it is pursuing that moving point. That analogy is often used to compare this method to the way humans drive. We tend to look some distance in front of the car and head toward that spot. This lookahead distance changes as we drive to reflect the wist of the road and vision occlusions.
 
 **pure_pursuit.cpp**
 
