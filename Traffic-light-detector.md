@@ -9,7 +9,7 @@ The purpose of this module is to process the images from the car's camera, detec
 * /camera/image_raw - The images from the camera
 
 ## Publishes to:
-/traffic_waypoint - Publishes the index of the waypoint that is closest to the a traffic light to this topic
+* /traffic_waypoint - Publishes the index of the waypoint that is closest to the a traffic light to this topic
 
 ## Source files
 Has two main files:
