@@ -4,6 +4,8 @@ This module receives information about the position of the car, the route the ca
 
 The purpose of this module is to publish an altered list to /final_waypoints that avoids hitting an obstacle or running a red light.
 
+Currently, almost nothing is implemented and this is a major part of the project
+
 ## Subscribes to:
 * /current_pose - Current position of the car
 * /base_waypoints - The predetermined path before any obstacle avoidance logic
