@@ -6,4 +6,4 @@ The following modules are present in the self-driving system:
 * [[Drive-by-Wire Twist controller|Drive-by-Wire Module]]
 * [[Waypoint follower]]
 * [[Waypoint loader|Waypoint loader]]
-* [[Waypoint updater]] Waypoint updater
+* [[Waypoint updater]]
