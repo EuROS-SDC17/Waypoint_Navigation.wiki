@@ -12,6 +12,10 @@ The purpose of this module is to process the images from the car's camera, detec
 * /traffic_waypoint - Publishes the index of the waypoint that is closest to the a traffic light to this topic
 
 ## Source files
-Has two main files:
-* light_classification/tl_classifier.py - Classifier for determining the status of the traffic light
+Has three main files:
+* light_classification/tl_classifier.py - Classifier for determining the status of the traffic light based on OpenCV
+* light_classification/tl_classifier_cnn.py - Classifiers for determining the status of the traffic light based on TensorFlow's deep learning 
 * tl_detector.py - All the other logic goes here, including finding the closest traffic light
+
+The tl_detector operates in detecting a traffic light and its state using a couple of deep learning networks to be found in light_classification/tl_classifier_cnn.py:
+* CNNTLClassifier is based on TensorFlow Detection API ssd_mobilenet_v1_coco, a light and fast network for object detection (https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md) and it allows to spot candidate traffic lights in an image, providing the bounding boxes to crop them and analyzed their color.
